@@ -6,4 +6,6 @@ void main(){
     printf("This line Is by Deekshith");
     printf("Hello");
     printf("Hi ");
+    printf("deekshith");
+    printf("gagan");
 }
